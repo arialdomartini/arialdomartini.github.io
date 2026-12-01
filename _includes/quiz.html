@@ -1,0 +1,23 @@
+{% assign quiz_id = include.id | slugify %}
+<fieldset class="quiz">
+  <legend>{{ include.question | escape }}</legend>
+
+  <input class="quiz-option{% if include.correct == 'a' %} quiz-correct-option{% endif %}"
+         type="radio" name="{{ quiz_id }}" id="{{ quiz_id }}-a">
+  <label for="{{ quiz_id }}-a">{{ include.option_a | escape }}</label>
+
+  <input class="quiz-option{% if include.correct == 'b' %} quiz-correct-option{% endif %}"
+         type="radio" name="{{ quiz_id }}" id="{{ quiz_id }}-b">
+  <label for="{{ quiz_id }}-b">{{ include.option_b | escape }}</label>
+
+  <input class="quiz-option{% if include.correct == 'c' %} quiz-correct-option{% endif %}"
+         type="radio" name="{{ quiz_id }}" id="{{ quiz_id }}-c">
+  <label for="{{ quiz_id }}-c">{{ include.option_c | escape }}</label>
+
+  <div class="quiz-answer">
+    <p class="quiz-result quiz-correct">Correct!</p>
+    <p class="quiz-result quiz-wrong">Wrong!</p>
+
+    {{ include.answer | markdownify }}
+  </div>
+</fieldset>

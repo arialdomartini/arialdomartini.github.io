@@ -26,11 +26,14 @@
 
 .quiz {
     border: 0;
-    margin: 2em 0;
+    margin: 0em 0;
+    margin-top: 0;
     padding: 0;
 }
 
 .quiz legend {
+    border-bottom: none;
+    margin: 0;
     font-weight: bold;
 }
 
@@ -67,12 +70,11 @@
     font-weight: bold;
 }
 
-.quiz input#example-answer-b:checked ~ .quiz-answer .quiz-correct {
+.quiz input.quiz-correct-option:checked ~ .quiz-answer .quiz-correct {
     display: block;
 }
 
-.quiz input#example-answer-a:checked ~ .quiz-answer .quiz-wrong,
-.quiz input#example-answer-c:checked ~ .quiz-answer .quiz-wrong {
+.quiz input[type="radio"]:checked:not(.quiz-correct-option) ~ .quiz-answer .quiz-wrong {
     display: block;
 }
 
