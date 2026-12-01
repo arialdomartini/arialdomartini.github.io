@@ -5,6 +5,7 @@ author: <a href="https://arialdomartini.github.io">Arialdo Martini</a>
 tags:
 - git
 - jujutsu
+most_read: true
 ---
 1. Write commit messages before coding.
 2. Describe how the software behaves, not what you have done.
