@@ -319,3 +319,35 @@ blockquote {
     background-color: #007cff;
     /* background-color: #b83f3f; */
 }
+
+
+.blogpost details.answer > summary {
+    font-weight: bold;
+}
+
+
+     .blogpost details.answer > summary {
+         font-weight: bold;
+         cursor: pointer;
+         list-style: none;
+     }
+
+     .blogpost details.answer > summary::-webkit-details-marker {
+         display: none;
+     }
+
+     .blogpost details.answer > summary::before {
+         content: "";
+         display: inline-block;
+         margin-right: 0.4em;
+         border-top: 0.35em solid transparent;
+         border-bottom: 0.35em solid transparent;
+         border-left: 0.5em solid currentColor;
+     }
+
+     .blogpost details.answer[open] > summary::before {
+         border-top: 0.5em solid currentColor;
+         border-right: 0.35em solid transparent;
+         border-bottom: 0;
+         border-left: 0.35em solid transparent;
+     }
