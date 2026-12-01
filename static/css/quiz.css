@@ -1,0 +1,85 @@
+.blogpost details.answer > summary {
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.blogpost details.answer > summary::-webkit-details-marker {
+    display: none;
+}
+
+.blogpost details.answer > summary::before {
+    content: "";
+    display: inline-block;
+    margin-right: 0.4em;
+    border-top: 0.35em solid transparent;
+    border-bottom: 0.35em solid transparent;
+    border-left: 0.5em solid currentColor;
+}
+
+.blogpost details.answer[open] > summary::before {
+    border-top: 0.5em solid currentColor;
+    border-right: 0.35em solid transparent;
+    border-bottom: 0;
+    border-left: 0.35em solid transparent;
+}
+
+.quiz {
+    border: 0;
+    margin: 2em 0;
+    padding: 0;
+}
+
+.quiz legend {
+    font-weight: bold;
+}
+
+.quiz input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.quiz label {
+    display: inline-block;
+    cursor: pointer;
+    padding: 0.25em 0.5em;
+    margin-right: 0.75em;
+}
+
+.quiz input[type="radio"]:focus-visible + label,
+.quiz label:hover {
+    background-color: #eeeeee;
+}
+
+.quiz-answer {
+    display: none;
+    margin-top: 1em;
+    padding: 1em;
+    background-color: #fafaee;
+}
+
+.quiz input[type="radio"]:checked ~ .quiz-answer {
+    display: block;
+}
+
+.quiz-result {
+    display: none;
+    font-weight: bold;
+}
+
+.quiz input#example-answer-b:checked ~ .quiz-answer .quiz-correct {
+    display: block;
+}
+
+.quiz input#example-answer-a:checked ~ .quiz-answer .quiz-wrong,
+.quiz input#example-answer-c:checked ~ .quiz-answer .quiz-wrong {
+    display: block;
+}
+
+.quiz-wrong {
+    color: red;
+}
+
+.quiz-correct {
+    color: green;
+}

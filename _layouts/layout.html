@@ -38,6 +38,9 @@
     <link rel="alternate" type="application/atom+xml" title="Arialdo on Code" href="https://arialdomartini.github.io/feed.xml" />
     <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}static/css/syntax.css" />
     <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}static/css/bootstrap.css" />
+    {% if page.quiz %}
+    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}static/css/quiz.css" />
+    {% endif %}
     <!-- Google Analytics -->
     {% include /analytics-providers/google-gtag.html %}
   </head>
